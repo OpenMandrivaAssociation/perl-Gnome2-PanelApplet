@@ -11,6 +11,7 @@ Group:		Development/GNOME and GTK+
 Url:		https://gtk2-perl.sf.net/
 Source0:	http://www.cpan.org/modules/by-module/Gnome2/%{upstream_name}-%{upstream_version}.tar.gz
 
+BuildRequires:	make
 BuildRequires:	pkgconfig(gtk+-2.0)
 BuildRequires:	pkgconfig(libgnomeui-2.0)
 BuildRequires:	pkgconfig(libpanelapplet-2.0)
